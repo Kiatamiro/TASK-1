@@ -1,8 +1,11 @@
 package org.example.exception;
 
 public enum ErrorMessage {
-  EMPTY_FILE("File doesnt contain any information"),
-  NULL_ARRAY("Array cant be null");
+  EMPTY_FILE("File does not contain any information"),
+  NULL_ARRAY("Array cannot be null"),
+  INVALID_FILE_PATH("File path cant be null or empty"),
+  FILE_NOT_FOUND("File wasnt  found at the specified path"),
+  FILE_READ_ERROR("Error occurred while reading the file");
 
   private final String message;
 
